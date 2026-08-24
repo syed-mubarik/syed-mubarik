@@ -25,4 +25,3 @@ ASP.NET Core / .NET 8 RESTful API built using Clean Architecture, Entity Framewo
 ### 📫 Connect With Me
 
 * [LinkedIn](https://www.linkedin.com/in/syed-mubarik)
-* Email: [syedmubarik27@gmail.com](mailto:syedmubarik27@gmail.com)
